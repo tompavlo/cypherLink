@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Maps to context.getExternalFilesDir(null) -->
+    <external-files-path name="mesh_files" path="." />
+    <!-- Maps to /storage/emulated/0/Download -->
+    <external-path name="downloads" path="Download" />
+    <!-- Maps to context.getCacheDir() / mesh_cache -->
+    <cache-path name="mesh_cache" path="mesh_cache/" />
+</paths>
